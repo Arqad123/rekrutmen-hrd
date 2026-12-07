@@ -3,6 +3,10 @@
 Portal HRD untuk mengelola berkas pelamar di **Nextcloud**.
 
 
+## Login
+Akun awal: **admin / admin123** (bisa membuka Panel Admin) dan **user / user123**.
+Data pengguna dan log aktivitas disimpan di `DATA_DIR/db.json`. Panel Admin menampilkan aktivitas secara langsung (real-time).
+
 ## Kebutuhan
 - Node.js 20 atau lebih baru
 - Nextcloud dengan folder **CV-Pelamar** dan **Hasil-Wawancara**

@@ -4,6 +4,7 @@ const os = require('os');
 const info = require('./data/info.json');
 
 const app = express();
+require('./lib/auth')(app, { brand: 'PT Nusantara Logistik', warna: '#9a3412', slogan: 'Kelola CV pelamar dan hasil wawancara dalam satu portal.', loginBg: '', aksi: {} });
 app.use(express.static(__dirname + '/public'));
 const PORT = process.env.HR_PORT || 5003;
 const HOST = process.env.HR_HOST || '0.0.0.0';
@@ -18,7 +19,7 @@ app.get('/', (req, res) => {
   res.send(`<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
     <title>PT Nusantara Logistik</title><link rel="stylesheet" href="/style.css"></head><body>
     <div class="head"><div class="in"><div class="logo">PT Nusantara Logistik<small>Portal Rekrutmen HRD</small></div>
-    <div class="tabs"><a class="on" href="/">Beranda</a><a href="${NC}" target="_blank">Dokumen</a><a href="/health">Status</a></div></div></div>
+    <div class="tabs"><a class="on" href="/">Beranda</a><a href="${NC}" target="_blank">Dokumen</a><a href="/health">Status</a></div></div></div><section class="hero"><div class="hin"><div><h2>Rekrutmen 2026</h2><p>Kelola CV pelamar dan hasil wawancara dalam satu portal.</p><div class="chips"><span>3 lowongan aktif</span><span>128 pelamar</span><span>Batas berkas 20 Des</span></div></div><svg viewBox="0 0 150 150"><rect x="35" y="15" width="80" height="115" rx="8"/><circle cx="75" cy="58" r="18" fill="rgba(0,0,0,.25)"/><rect x="52" y="88" width="46" height="8" rx="4" fill="rgba(0,0,0,.25)"/><rect x="60" y="103" width="30" height="6" rx="3" fill="rgba(0,0,0,.25)"/></svg></div></section>
     <div class="wrap"><div>
       <div class="box"><h3>Berkas Rekrutmen</h3><table><tr><th>Folder</th><th>Akses</th><th></th></tr>${baris}</table></div>
       <div class="box"><h3>Pengumuman</h3><ul class="news">${news}</ul></div></div>
