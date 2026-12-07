@@ -1,0 +1,12 @@
+{
+  "name": "rekrutmen-hrd",
+  "version": "1.0.0",
+  "description": "Portal berkas rekrutmen HRD (Nextcloud)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
